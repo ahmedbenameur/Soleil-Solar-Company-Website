@@ -6,6 +6,63 @@
     box-sizing: border-box;
     font-family: "stolzl", sans-serif;
 }
+/* Top CTA Bar Theme Styles */
+.top-cta-bar {
+    background-color: rgba(0, 0, 0, 0.9); /* matches dark theme sections */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px 20px;
+}
+
+.cta-container {
+    max-width: 1290px; /* same as other sections */
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+@media screen and (min-width: 650px) {
+    .cta-container {
+        flex-direction: row;
+        text-align: left;
+        gap: 20px;
+    }
+}
+
+.cta-text {
+    font-family: "stolzl", sans-serif;
+    font-size: 16px;
+    color: #e0e2e0; /* soft white */
+    line-height: 1.5;
+    max-width: 800px;
+}
+
+@media screen and (max-width: 650px) {
+    .cta-text {
+        font-size: 14px;
+    }
+}
+
+.cta-link {
+    font-family: "stolzlMedium", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #e0a300; /* matches section-1-detail button color */
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 50px;
+    background-color: #141414; /* subtle dark button */
+    transition: all 0.3s ease;
+}
+
+.cta-link:hover {
+    background-color: #e0a300; /* highlight on hover */
+    color: black;
+}
+
 
 /* Section - 1 */
 
