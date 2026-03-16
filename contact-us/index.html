@@ -1,207 +1,201 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
+<!doctype html>
+<html lang="fr">
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact Us</title>
+    <title>Contactez-nous</title>
 
     <link rel="stylesheet" href="../styles/common.css" />
     <link rel="stylesheet" href="../styles/contact-us.css" />
-    <script src="https://kit.fontawesome.com/240b0bf0d2.js" crossorigin="anonymous"></script>
-</head>
 
-<body>
+    <script
+      src="https://kit.fontawesome.com/240b0bf0d2.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  </head>
+
+  <body>
     <!-- Header -->
     <header>
-        <a href="../" class="company-logo">
-            <img src="../assets/images/soleil-Logo-2.webp" alt="soleil-Logo" />
-        </a>
-        <nav>
-            <a href="../"> Home </a>
-            <div class="services-container">
-                <a href="../our-services/">Services</a>
-                <div class="tooltip">
-                    <a href="../maintenance/">Maintenance</a>
-                    <a href="../panel-cleaning/">Panel Cleaning</a>
-                    <a href="../service-03/">Battery Installation</a>
-                    <a href="../inverter-replacement/">Inverter Replacement</a>
-                </div>
-            </div>
-            <a href="../about-us/"> About US </a>
-            <a href="../our-team/"> Our Team </a>
-            <a href="./" class="active">Contact Us</a>
-        </nav>
-        <a href="#" class="responsive-menu">
-            <i class="fa-solid fa-bars"></i>
-        </a>
-        <a href="./" class="header-btn"> Request a Quote </a>
+      <a href="../" class="company-logo">
+        <img src="../assets/images/soleil-Logo.webp" alt="soleil-Logo" />
+      </a>
+
+      <nav>
+        <a href="../">Accueil</a>
+        <a href="./" class="active">Contactez-nous</a>
+      </nav>
+
+      <a href="#" class="responsive-menu">
+        <i class="fa-solid fa-bars"></i>
+      </a>
+
+      <a href="./" class="header-btn">Demander un devis</a>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero-section">
-        <div>
-            <h2 class="title">Contacts</h2>
-        </div>
+      <div>
+        <h2 class="title">Contacts</h2>
+      </div>
     </section>
 
-    <!-- Section-1:Our Services -->
+    <!-- Section 1 -->
     <section class="section-1">
-        <div class="service">
-            <i class="fa-solid fa-fan"></i>
-            <h3>Renewable Source</h3>
-            <p>
-                Harness clean, renewable energy to reduce your carbon footprint and
-                promote sustainability.
-            </p>
-        </div>
-        <div class="service">
-            <i class="fa-solid fa-tower-cell"></i>
-            <h3>Easy Installation</h3>
-            <p>
-                Designed for a quick, hassle-free setup, making renewable energy
-                accessible to everyone.
-            </p>
-        </div>
-        <div class="service">
-            <i class="fa-solid fa-calendar-days"></i>
-            <h3>Low Maintenance</h3>
-            <p>
-                Built for durability and efficiency, requiring minimal upkeep for
-                long-term savings.
-            </p>
-        </div>
+      <div class="service">
+        <i class="fa-solid fa-fan"></i>
+        <h3>Source renouvelable</h3>
+        <p>
+          Exploitez une énergie propre et renouvelable pour réduire votre
+          empreinte carbone et favoriser la durabilité.
+        </p>
+      </div>
+
+      <div class="service">
+        <i class="fa-solid fa-tower-cell"></i>
+        <h3>Installation facile</h3>
+        <p>
+          Conçue pour une mise en service rapide et sans tracas, rendant
+          l'énergie renouvelable accessible à tous.
+        </p>
+      </div>
+
+      <div class="service">
+        <i class="fa-solid fa-calendar-days"></i>
+        <h3>Faible maintenance</h3>
+        <p>
+          Conçu pour la durabilité et l'efficacité, nécessitant peu d'entretien
+          pour des économies à long terme.
+        </p>
+      </div>
     </section>
 
-    <!-- Section - 2 -->
+    <!-- Contact -->
     <section class="contact-us">
-        <div class="contact-us-detail">
-            <span>CONTACT OUR EXPERTS</span>
-            <h2>Get Your Free Solar Consultation Today!</h2>
-            <h3>Power Your Future with Clean, Renewable Energy!</h3>
-            <p>
-                Ready to switch to clean, renewable energy? Our solar experts are here
-                to guide you every step of the way. Get a personalized quote and
-                discover how much you can save with solar power.
-            </p>
-            <div class="detail">
-                <i class="fa-solid fa-phone"></i>
-                <span>0 800 555 44 33</span>
-            </div>
+      <div class="contact-us-detail">
+        <span>CONTACTEZ NOS EXPERTS</span>
+
+        <h2>Obtenez votre consultation solaire gratuite dès aujourd'hui !</h2>
+
+        <h3>
+          Alimentez votre avenir avec une énergie propre et renouvelable !
+        </h3>
+
+        <p>
+          Prêt à passer à une énergie propre et renouvelable ? Nos experts
+          solaires sont là pour vous guider à chaque étape. Demandez un devis
+          personnalisé et découvrez combien vous pouvez économiser grâce à
+          l'énergie solaire.
+        </p>
+
+        <div class="detail">
+          <i class="fa-solid fa-phone"></i>
+          <span>+216 58 668 369</span>
         </div>
-        <div class="contact-us-form">
-            <form action="mailto:munibqazi770@gmail.com" method="get" enctype="text/plain">
-                <div class="input-field">
-                    <i class="fa-regular fa-user"></i>
-                    <input type="text" name="name" placeholder="Name" />
-                </div>
-                <div class="input-field">
-                    <i class="fa-solid fa-phone"></i>
-                    <input type="text" name="phone" placeholder="Phone" />
-                </div>
-                <div class="input-field">
-                    <i class="fa-solid fa-envelope"></i>
-                    <input type="email" name="email" placeholder="Email Address" />
-                </div>
-                <div class="input-field">
-                    <i class="fa-solid fa-info"></i>
-                    <input type="text" name="subject" placeholder="Subject" />
-                </div>
-                <div class="input-field" style="align-self: center">
-                    <i class="fa-solid fa-pen"></i>
-                    <textarea name="message" placeholder="How can we help You? Feel free to get in touch!"></textarea>
-                </div>
-                <button type="button">
-                    <i class="fa-solid fa-arrow-right" style="margin-right: 5px"></i>
-                    <span>Get in Touch</span>
-                </button>
-            </form>
-        </div>
+      </div>
+
+      <div class="contact-us-form">
+        <form id="contactForm">
+          <div class="input-field">
+            <i class="fa-regular fa-user"></i>
+            <input type="text" name="name" placeholder="Nom" required />
+          </div>
+
+          <div class="input-field">
+            <i class="fa-solid fa-phone"></i>
+            <input type="text" name="phone" placeholder="Téléphone" required />
+          </div>
+
+          <div class="input-field">
+            <i class="fa-solid fa-envelope"></i>
+            <input
+              type="email"
+              name="email"
+              placeholder="Adresse e-mail"
+              required
+            />
+          </div>
+
+          <div class="input-field">
+            <i class="fa-solid fa-info"></i>
+            <input type="text" name="subject" placeholder="Sujet" required />
+          </div>
+
+          <div class="input-field" style="align-self: center">
+            <i class="fa-solid fa-pen"></i>
+
+            <textarea
+              name="message"
+              placeholder="Comment pouvons-nous vous aider ?"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit">
+            <i class="fa-solid fa-arrow-right" style="margin-right: 5px"></i>
+            <span>Envoyer</span>
+          </button>
+        </form>
+      </div>
     </section>
 
-    <!-- Section - 3 -->
+    <!-- Section 3 -->
     <section class="section-3">
-        <span>WIND TURBINES</span>
-        <h2>Produce Your Own Clean Energy</h2>
-        <button type="button">
-            <span> Get in Touch </span>
-            <i class="fa-solid fa-arrow-right" style="margin-left: 20px"></i>
-        </button>
+      <span>ÉOLIENNES</span>
+
+      <h2>Produisez votre propre énergie propre</h2>
+
+      <button type="button">
+        <span>Contactez-nous</span>
+        <i class="fa-solid fa-arrow-right" style="margin-left: 20px"></i>
+      </button>
     </section>
 
-    <!-- footer -->
+    <!-- Footer -->
     <footer>
-        <div class="footer-data">
-            <div class="footer-head">
-                <a href="../" class="company-logo">
-                    <img src="../assets/images/soleil-Logo.webp" alt="soleil-Logo" />
-                </a>
-                <div class="footer-links" style="color: #faf1c4">
-                    <a href="../"> Home </a>
-                    <a href="../our-services/"> Services </a>
-                    <a href="../about-us/"> About Us </a>
-                    <a href="../our-team/"> Our Team </a>
-                    <a href="./"> Contact Us </a>
-                </div>
-            </div>
-            <div class="seprator"></div>
-            <div class="footer-address">
-                <p>Germany — 785 15h Street, Office 47 Berlin, De 81566</p>
-                <div>
-                    <a href="#/"> +1 840 841 25 69 </a>
-                    <a href="#/" style="color: gray"> info@email.com </a>
-                </div>
-                <div>
-                    <p>Get Fresh updates.</p>
-                    <a>Just Subscribe</a>
-                </div>
-            </div>
-            <div class="copyright">
-                <p>farooq © 2025. All Rights Reserved.</p>
-                <div class="links">
-                    <a href="#/">
-                        <i title="icon" class="fa-brands fa-facebook-f" style="width: 30px; height: 30px"></i>
-                    </a>
-                    <a href="#/">
-                        <i title="icon" class="fa-brands fa-x-twitter" style="width: 30px; height: 30px"></i>
-                    </a>
-                    <a href="#/">
-                        <i title="icon" class="fa-brands fa-instalod" style="width: 30px; height: 30px"></i>
-                    </a>
-                    <a href="#/">
-                        <i title="icon" class="fa-brands fa-instagram" style="width: 30px; height: 30px"></i>
-                    </a>
-                </div>
-            </div>
+      <div class="footer-data">
+        <div class="seprator"></div>
+
+        <div class="footer-address">
+          <p>BIR ALI BEN KHLIFA - SFAX</p>
+          <p>FAOUR - GBELLI</p>
+
+          <div>
+            <a href="#">+216 58 668 369</a>
+            <a href="#" style="color: gray">contact@davidenergiesolaire.com</a>
+          </div>
         </div>
+
+        <div class="copyright">
+          <p>© 2026 David Energie Solaire — Tous droits réservés.</p>
+        </div>
+      </div>
     </footer>
 
     <script>
-        document
-            .querySelector("form")
-            .addEventListener("submit", function (event) {
-                event.preventDefault(); // Prevent default form submission
+      (function () {
+        emailjs.init("EauT1BB_QFs_GOET7");
+      })();
 
-                // Get form values
-                const name = document.querySelector("input[name='name']").value;
-                const phone = document.querySelector("input[name='phone']").value;
-                const email = document.querySelector("input[name='email']").value;
-                const subject = document.querySelector("input[name='subject']").value;
-                const message = document.querySelector(
-                    "textarea[name='message']"
-                ).value;
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
 
-                // Construct mailto link
-                const mailtoLink = `mailto:munibqazi770@gmail.com?subject=${encodeURIComponent(
-                    subject
-                )}&body=${encodeURIComponent(
-                    `Name: ${name}\nPhone: ${phone}\nEmail: ${email}\n\nMessage:\n${message}`
-                )}`;
-
-                // Open the default email client
-                window.location.href = mailtoLink;
-            });
+          emailjs.sendForm("service_64srven", "template_swavpjm", this).then(
+            function () {
+              alert("Message envoyé avec succès !");
+              document.getElementById("contactForm").reset();
+            },
+            function (error) {
+              alert("Erreur lors de l'envoi du message");
+              console.log(error);
+            },
+          );
+        });
     </script>
-</body>
-
+  </body>
 </html>
